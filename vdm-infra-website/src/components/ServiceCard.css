@@ -1,0 +1,38 @@
+.service-card {
+    padding: 40px 30px;
+    text-align: center;
+    background-color: var(--color-bg);
+    transition: var(--transition);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-xl);
+    border-color: var(--color-primary);
+}
+
+.service-card .icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    display: block;
+    transition: var(--transition);
+}
+
+.service-card:hover .icon {
+    transform: scale(1.1);
+}
+
+.service-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.service-card p {
+    line-height: 1.6;
+    color: var(--color-text-light);
+}
